@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi! My name is Chenghao Qiu (邱成浩, pronounced as chan-how chew). I'm a second-year PhD student in Computer Science at [Texas A&M University](https://www.tamu.edu), advised by Dr. [Yi Zhou](https://sites.google.com/site/yizhouhomepage/home). I hold my B.S. degree in Computer Science from [Tianjin University](https://en.tju.edu.cn/).
+Hi! My name is Chenghao Qiu (邱成浩, pronounced as chan-how chew). I'm a second-year PhD student in Computer Science at [Texas A&M University](https://www.tamu.edu)<img class="inline-logo" src="/images/logos/tamu.png" alt="TAMU logo">, advised by Dr. [Yi Zhou](https://sites.google.com/site/yizhouhomepage/home). I hold my B.S. degree in Computer Science from [Tianjin University](https://en.tju.edu.cn/)<img class="inline-logo" src="/images/logos/tju.png" alt="TJU logo">.
 
 My Email and other contact info are available in the sidebar. Click [here](https://chenghao-qiu.github.io/cv/) to view my CV.
 
@@ -56,7 +56,8 @@ Academic Service
 ======
 - **Area Chair**: ES-Reasoning @ ICLR 2026
 - **Journal Reviewer**: DMLR
-- **Conference Reviewer**: ICLR 2026, ICML 2026, NIPS 2026
+- **Conference Reviewer**: ICLR 2026/2027, ICML 2026, NeurIPS 2026
+- **Workshop Proposal Reviewer**: ICLR 2027
 
 <!-- A data-driven personal website
 ======
