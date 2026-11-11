@@ -47,7 +47,9 @@
 
   p, li {
     font-family: $sans-serif;
-    font-size: $type-size-6;
+    /* ~13.6px. The theme's 0.75em was tuned for an 18px base and drops to
+       12px now that the base is 16px, which is too small to read comfortably */
+    font-size: 0.85em;
     line-height: 1.5;
   }
 
@@ -125,7 +127,7 @@
 }
 .sidebar .author__name {
   font-family: $sans-serif;
-  font-size: $type-size-5;
+  font-size: 1.125em; /* 18px, same as before the base size change */
 }
 
 .sidebar .author__desktop {
@@ -146,6 +148,9 @@
 
 .author__bio {
   margin: 0;
+  /* honour the "\n" in the bio set in _config.yml as a real line break;
+     by default HTML collapses it into a space */
+  white-space: pre-line;
 
   @include breakpoint($large) {
     margin-top: 10px;

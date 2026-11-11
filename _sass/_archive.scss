@@ -57,16 +57,26 @@
   color: $text-color;
 }
 
+/* small text under a publication title (authors, links) */
+$pub-meta-size: 0.85em;
+
 .archive__item-authors {
   margin-top: 0;
-  margin-bottom: 0.75em;
-  font-size: $type-size-6;
+  margin-bottom: 0.3em;
+  font-size: $pub-meta-size;
   line-height: 1.5;
   color: $gray;
 
   strong {
     color: $text-color;
   }
+}
+
+/* "paper / code / model" row */
+.archive__item-links {
+  margin: 0 0 0.75em;
+  font-size: $pub-meta-size;
+  color: $gray;
 }
 
 /* remove border*/
@@ -141,6 +151,10 @@
     min-width: 0;
   }
 
+  .archive__item-title {
+    font-size: 1.1em;
+  }
+
   @media screen and (max-width: 600px) {
     flex-direction: column;
 
@@ -149,6 +163,41 @@
       flex-basis: auto;
     }
   }
+}
+
+
+/*
+   Publication list embedded in a regular page (e.g. the homepage).
+   Regular pages style every h2 / p inside .page__content, so restore the
+   compact look the list has on the Publications page.
+   ========================================================================== */
+
+.home-pubs {
+  .archive__item-title {
+    margin-top: 1em;
+    padding-bottom: 0;
+  }
+
+  .archive__item-venue {
+    margin: 0.2em 0;
+  }
+
+  .archive__item-authors {
+    margin: 0 0 0.3em;
+    font-size: $pub-meta-size;
+  }
+
+  .archive__item-links {
+    margin: 0 0 0.75em;
+    font-size: $pub-meta-size;
+  }
+}
+
+/* .page__content prefix: has to outrank ".page__content p { font-size: 1em }" */
+.page__content .home-pubs__note {
+  margin-bottom: 0;
+  font-size: $pub-meta-size;
+  color: $gray;
 }
 
 

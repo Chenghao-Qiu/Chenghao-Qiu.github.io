@@ -7,49 +7,67 @@ redirect_from:
   - /about.html
 ---
 
-Hi! My name is Chenghao Qiu (邱成浩, pronounced as chan-how chew). I'm a second-year PhD student in Computer Science at [Texas A&M University](https://www.tamu.edu)<img class="inline-logo" src="/images/logos/tamu.png" alt="TAMU logo">, advised by Dr. [Yi Zhou](https://sites.google.com/site/yizhouhomepage/home). I hold my B.S. degree in Computer Science from [Tianjin University](https://en.tju.edu.cn/)<img class="inline-logo" src="/images/logos/tju.png" alt="TJU logo">.
+I am a PhD student (2025–) in Computer Science at [Texas A&M University](https://www.tamu.edu)<img class="inline-logo" src="/images/logos/tamu.png" alt="TAMU logo">, advised by Dr. [Yi Zhou](https://sites.google.com/site/yizhouhomepage/home). I hold my B.S. degree in Computer Science from [Tianjin University](https://en.tju.edu.cn/)<img class="inline-logo" src="/images/logos/tju.png" alt="TJU logo">.
 
-My Email and other contact info are available in the sidebar. Click [here](https://chenghao-qiu.github.io/cv/) to view my CV.
+My contact info is in the sidebar, and here is my [CV](/cv/).
 
 Research
 ======
-<p>
-Click here to view my <a href="https://chenghao-qiu.github.io/publications/">Selected Publications</a>, or visit my full <a href="https://scholar.google.com/citations?user=ZRkB1E0AAAAJ&hl=en">Google Scholar profile</a>.
-</p>
-My current research mainly focuses on the ML and Foundation Models, particularly LLM In-Context Learning (ICL). I also work on efficient and robust analog neural networks.
+See the <a href="/publications/">full publication list</a> or my <a href="{{ site.author.googlescholar }}" target="_blank">Google Scholar profile</a>.
+
+My current research mainly focuses on machine learning and foundation models, particularly LLM In-Context Learning (ICL). I also work on efficient and robust neural networks, including analog compute-in-memory (CIM).
 
 <span style="color: #c0392b;">If you're interested in collaborating or just want to chat about research, feel free to email me!</span>
 
+Selected Publications
+------
+<p class="home-pubs__note">
+  <sup>*</sup> equal contribution &nbsp;·&nbsp; <sup>†</sup> corresponding author
+</p>
+<div class="home-pubs">
+{% for post in site.publications reversed %}
+  {% if post.selected %}
+    {% include archive-single.html %}
+  {% endif %}
+{% endfor %}
+</div>
+
 News
 ======
-<div style="max-height: 200px; overflow-y: auto; border: 1px solid #ccc; padding: 10px;">
-  
-  <p style="font-size:14px; margin: 0 0 0.5em 0;">
-    <span style="color: #; font-weight: bold;">Jul, 2026 -</span> 
+<div class="news-list">
+
+  <span class="news-date">Sep, 2026</span>
+  <span class="news-text">
+    Our paper "OASIS" accepted by NeurIPS 2026! 🎉
+    <a href="https://openreview.net/forum?id=yjVSLVS0Dh" target="_blank">link</a>
+  </span>
+
+  <span class="news-date">Jul, 2026</span>
+  <span class="news-text">
     Our paper "DAPA" accepted by COLM 2026! 🎉
     <a href="https://openreview.net/forum?id=6EJ27eMSBB" target="_blank">link</a>
-  </p>
+  </span>
 
-  <p style="font-size:14px; margin: 0 0 0.5em 0;">
-    <span style="color: #; font-weight: bold;">Nov, 2025 -</span> 
+  <span class="news-date">Nov, 2025</span>
+  <span class="news-text">
     Passed my PhD qualifying exam! 🤠
-  </p>
+  </span>
 
-  <p style="font-size:14px; margin: 0 0 0.5em 0;">
-    <span style="color: #; font-weight: bold;">Aug, 2025 -</span> 
+  <span class="news-date">Aug, 2025</span>
+  <span class="news-text">
     Started my PhD in <a href="https://engineering.tamu.edu/cse" target="_blank">Computer Science</a> at <a href="https://www.tamu.edu" target="_blank">Texas A&M University</a>. 🤠
-  </p>
-  
-  <p style="font-size:14px; margin: 0 0 0.5em 0;">
-    <span style="color: #; font-weight: bold;">May, 2025 -</span> 
+  </span>
+
+  <span class="news-date">May, 2025</span>
+  <span class="news-text">
     Our paper "GERM" accepted by ICML 2025! 🎉 Many thanks to all my co-authors.
     <em>(Co-first author)</em>
     <a href="https://openreview.net/forum?id=oyUiJmkD7H" target="_blank">link</a>
-  </p>
-  <!-- 添加更多新闻条目 -->
-  <!-- <p style="font-size:14px; margin: 0 0 0.5em 0;">
-    Another news item here...
-  </p> -->
+  </span>
+
+  <!-- 添加更多新闻条目：复制下面两行，放到列表最上面 -->
+  <!-- <span class="news-date">Mon, YYYY</span>
+  <span class="news-text">Another news item here...</span> -->
 </div>
 
 Academic Service

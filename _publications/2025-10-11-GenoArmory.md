@@ -6,6 +6,15 @@ permalink: /publications/2025-10-11-GenoArmory
 excerpt: 'H Luo<sup>*</sup>, <strong>C Qiu</strong><sup>*</sup>, Y Wang, S Wu, J Yu, Z Pan, W Mao, H Fang, H Xu, H Liu<sup>†</sup>, B Wang<sup>†</sup>, Y Chen<sup>†</sup>'
 date: 2025-10-11
 venue: 'arXiv preprint'
+pub_links:
+  - name: paper
+    url: "https://arxiv.org/abs/2505.10983"
+  - name: code
+    url: "https://github.com/MAGICS-LAB/GenoArmory"
+  - name: model
+    url: "https://huggingface.co/collections/magicslabnu/gfm"
+  - name: dataset
+    url: "https://huggingface.co/datasets/magicslabnu/GenoAdv"
 header:
   teaser: publications/genoarmory.jpg
 ---

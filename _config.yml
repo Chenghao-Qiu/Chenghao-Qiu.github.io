@@ -8,10 +8,11 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Chenghao Qiu / Home"
+title                    : "Chenghao Qiu"
 title_separator          : "-"
 name                     : &name "Chenghao Qiu"
-description              : &description "Computer Science and Technology"
+# Shown as the small text under the title in search results (keep it under ~160 characters)
+description              : &description "I am a CS PhD student at Texas A&M University, advised by Dr. Yi Zhou, working on machine learning and foundation models, particularly LLM in-context learning."
 url                      : https://chenghao-qiu.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Chenghao-Qiu/Chenghao-Qiu.github.io"
@@ -23,8 +24,8 @@ author:
   # Biographic information
   avatar           : "profile.png"
   name             : "Chenghao Qiu, 邱成浩"
-  pronouns         : "he/his"  
-  bio              : "CS PhD at TAMU\n chenghaoqiu[at]tamu[dot]edu"
+  pronouns         : "he/him"  
+  bio              : "CS PhD student at TAMU\n chenghaoqiu[at]tamu[dot]edu"
   location         : "TX, USA"
   employer         : "Texas A&M University"
   uri              : # URL
@@ -74,9 +75,9 @@ author:
   # zhihu            : # URL
 
 # Publication Category - The following the list of publication categories and their headings
+# Sections on the Publications page. To feature a paper on the homepage,
+# add "selected: true" to its front matter (independent of its category).
 publication_category:
-  selected:
-    title: 'Selected Publications'
   books:
     title: 'Books'
   manuscripts:
@@ -184,6 +185,12 @@ exclude:
   - README
   - tmp
   - vendor
+  # template tooling kept in the repo but not published
+  - markdown_generator
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - CONTRIBUTING.md
 keep_files:
   - .git
   - .svn
